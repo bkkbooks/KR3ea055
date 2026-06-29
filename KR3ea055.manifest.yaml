@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR3ea055/v1
+canonical_location: https://kanripo.org/bkk/KR3ea055/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 古本難經闡註
+  identifiers:
+    krp: KR3ea055
+  tags:
+    kr-categories: KR3ea
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea055.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR3ea055_001.yaml
+    hash: sha256:a45678d2638651b9fa23939092fd69ac65dc468c6701c275dec9106260f20492
+table_of_contents: []
+hash: sha256:7b7877d5f161b90963b1580821ec2b2d53347114bbb6f1425cbfead0b4f3ed2a
